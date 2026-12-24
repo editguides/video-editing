@@ -6,6 +6,8 @@ I'll be honest: video editors might not be particularly happy with me after this
 
 But before you judge, hear me out until the end. You might even end up appreciating what I've built.
 
+<img width="2560" height="1440" alt="I Built an AI Video Editor that can edit Long-Form YouTube Videos" src="https://github.com/user-attachments/assets/44b3b8ca-6ce2-4a11-9b0f-7cd196b91093" />
+
 Over the last few videos published on my two channels, both crossed 100,000 views. And here's the interesting part: both videos were edited with AI.
 
 Until recently, most of what we saw AI doing was editing Instagram Reels and short-form videos. We also experimented with an AI-powered GTA 6 clipper that could automatically identify and cut clips.
@@ -16,9 +18,7 @@ I wanted to see if AI could handle long-form video editing.
 
 And not just basic editing. I'm talking about cuts, B-rolls, motion graphics, sound effects, music, text animations, and everything else that goes into making an engaging YouTube video.
 
-The video you're watching right now is also AI-edited.
-
-Well, not entirely. There's still some human involvement, and I'll explain exactly how much later.
+<img width="2560" height="1440" alt="Your own AI video editor" src="https://github.com/user-attachments/assets/a06db9b2-1940-41a0-b013-99b7fed5e06e" />
 
 What I want to share here isn't just a prompt that you can copy and paste. I want to walk you through the entire process of building an AI editor that understands your editing preferences, learns from your references, and can be customised according to your style.
 
@@ -28,17 +28,19 @@ Let's get into it.
 
 The first thing I needed was an interface through which I could interact with an AI that could actually work with files on my computer.
 
-I used Claude, specifically Claude Code, but you can also explore ChatGPT Codex or Google's Antigravity.
+I used Claude, specifically [Claude](https://claude.ai/) Code, but you can also explore [ChatGPT Codex](https://chatgpt.com/codex/) or [Google's Antigravity](https://antigravity.google/).
 
 The important thing is that these tools can work at the system level, interact with your local files, and execute the operations required for video editing.
 
-I personally used the Claude desktop application rather than the browser version.
+I personally used the Claude desktop application rather than the browser version. For a good video editor, I personally went with [CapCut AI video editor](https://www.editguides.com/).
 
 Once I opened Claude Code, I started a new session and selected a dedicated folder on my computer where I wanted all the editing-related files to be stored.
 
 I created a folder called **AI Editor**.
 
 Think of this folder as the workspace for your AI editor. Everything related to your editing projects will be organised here.
+
+<img width="2560" height="1440" alt="Step 1 - the interface" src="https://github.com/user-attachments/assets/7ee52391-4197-43d6-9a26-a34a6331c3c4" />
 
 Now, you don't need to create dozens of folders manually. You only need three basic folders to get started:
 
@@ -68,6 +70,8 @@ Maybe you love the motion graphics between 2:10 and 2:30. Perhaps you like the B
 Mention those timestamps when giving instructions to your AI editor.
 
 This way, it knows exactly which parts of your references to study and what kind of editing techniques you want it to replicate.
+
+<img width="2560" height="1440" alt="It studies your references" src="https://github.com/user-attachments/assets/961e128c-f163-4a0d-8bfd-c78c2b2c754a" />
 
 Instead of giving AI a vague idea of your editing preferences, you're teaching it your actual taste.
 
@@ -99,11 +103,15 @@ The first time, you taste it and say, "This is good, but there's a little less s
 
 The chef makes another attempt.
 
+<img width="2560" height="1440" alt="Think of a chef" src="https://github.com/user-attachments/assets/308f9ec2-f3a3-4def-b4cc-f03e206bbc64" />
+
 You give more feedback, and after a couple of iterations, the chef finally understands your taste.
 
 Eventually, you tell the chef to remember the exact measurements because you want the same taste every time.
 
 That's essentially how AI skills work.
+
+<img width="1920" height="1080" alt="Look at ready made skills at github" src="https://github.com/user-attachments/assets/1b5b06c9-a3c2-4512-8dec-35115e2d1129" />
 
 An AI editor needs to understand several different tasks:
 
@@ -120,13 +128,13 @@ Instead of teaching all these skills from scratch, I used existing repositories 
 
 Some of the tools and skills I used included:
 
-- **Faster Whisper:** For audio transcription.
+- **[Faster Whisper](https://github.com/SYSTRAN/faster-whisper):** For audio transcription.
 - **Video-related editing tools:** For cutting and processing footage.
 - **Herc Edit Kit:** For editing rules and style guidance.
 - **HyperFrames:** For motion graphics.
 - **Claude Video Effects:** For video effects.
 - **AirShot:** For sound effects.
-- **FFmpeg:** For rendering and exporting the final video.
+- **[FFmpeg](https://www.ffmpeg.org/):** For rendering and exporting the final video.
 
 These are separate tools that help the AI perform different parts of the editing process.
 
@@ -148,6 +156,8 @@ One important thing: don't just tell it to copy the repositories. Ask it to inst
 
 Once the installation is complete, Claude creates a file called **CLAUDE.md** inside your project folder.
 
+<img width="2560" height="1440" alt="Download claude" src="https://github.com/user-attachments/assets/3376f173-ff19-4851-adf5-5ce243ae7912" />
+
 And this brings us to the next step.
 
 ## 3. The Rulebook: Understanding CLAUDE.md
@@ -164,6 +174,8 @@ But here's where things get interesting.
 
 You can also customise this rulebook.
 
+<img width="1920" height="1080" alt="The rule Book" src="https://github.com/user-attachments/assets/892f150c-6030-435e-8f02-8766d2f51177" />
+
 For example, suppose you like the font and colour combinations used in a particular video.
 
 Maybe you prefer red, white, and purple text. Or perhaps you want a completely different typography style.
@@ -171,6 +183,8 @@ Maybe you prefer red, white, and purple text. Or perhaps you want a completely d
 You can ask Claude to modify the rules accordingly.
 
 The same applies to motion graphics, text placement, effects, and other editing preferences.
+
+<img width="2560" height="1440" alt="What an editor does" src="https://github.com/user-attachments/assets/48b2b479-6a6f-439a-b0d3-710a107ca830" />
 
 This is what makes the setup personalised.
 
@@ -232,6 +246,8 @@ I had already got the opening two to three minutes edited by my human editor.
 
 I used this edited section as an additional reference so the AI could understand the kind of editing I wanted.
 
+<img width="1920" height="1080" alt="Where the work happens" src="https://github.com/user-attachments/assets/176e7650-256d-4203-b556-6386e2ce808c" />
+
 This gave it a practical example of my preferred editing style rather than relying entirely on written instructions.
 
 Once everything was in place, I was ready to give Claude the main prompt.
@@ -285,6 +301,8 @@ Now, one question I often get is: where did I get this prompt?
 
 The answer is that I didn't write it perfectly in one attempt.
 
+<img width="1920" height="1080" alt="The prompt" src="https://github.com/user-attachments/assets/8c25ed60-4a66-4d68-a0b1-4f7c7b154857" />
+
 I experimented with different instructions, discussed the workflow with Claude, answered its questions, and refined the process.
 
 Eventually, I asked Claude to create a reusable prompt based on everything it had learned about my requirements.
@@ -327,11 +345,15 @@ For the latter, you may need a separate video-generation tool.
 
 In my case, I already had a subscription to Higgsfield, so I could connect it to the workflow.
 
+<img width="1920" height="1080" alt="Using the AI video tool Higgsfield" src="https://github.com/user-attachments/assets/a3d63883-8204-4ac7-ae7f-21765e2e9556" />
+
 Claude itself doesn't automatically have every video-generation capability. It needs access to an appropriate external tool.
 
 You can connect supported services through integrations or connectors.
 
 For example, if you're using Google Flow, you can also use a connected browser workflow to access it, depending on your setup.
+
+<img width="1920" height="1080" alt="Add connector" src="https://github.com/user-attachments/assets/016b3c8d-3aca-4f37-961b-594f018f98c5" />
 
 I included an instruction in my workflow:
 
@@ -377,6 +399,8 @@ It might spend hours generating an output that doesn't match your expectations.
 You could also end up consuming your daily usage limits and having to wait until the next day to try again.
 
 Storyboarding helps avoid that problem.
+
+<img width="1920" height="1080" alt="Storyboard and the plan" src="https://github.com/user-attachments/assets/112382a0-db08-4e99-90c8-fa5b04fb53bd" />
 
 If you're an experienced editor, you can review the plan and request specific changes.
 
@@ -439,6 +463,8 @@ Since I had instructed it to aim for a score of up to 9.7 rather than automatica
 
 It also generated a QA report explaining what it thought was working well and where it noticed potential problems.
 
+<img width="1920" height="1080" alt="Self check and QA report" src="https://github.com/user-attachments/assets/fea5c2b5-e3a7-42de-839b-60c930d8efa0" />
+
 More importantly, it attempted to fix those issues itself.
 
 This additional review process helped improve the final output.
@@ -470,6 +496,8 @@ It handled the initial analysis, instructions, and decisions about how the video
 However, its usage limits were consumed relatively quickly.
 
 So I switched to **Claude Opus 5.5** for the remaining work.
+
+<img width="1920" height="1080" alt="Selecting the model to use" src="https://github.com/user-attachments/assets/741fe548-b142-4416-820d-b80c1389dac6" />
 
 I also want to clarify something about subscriptions.
 
