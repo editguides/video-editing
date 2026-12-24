@@ -529,6 +529,8 @@ That doesn't mean Claude will always produce the best output for everyone.
 
 Your results will depend on your instructions, reference material, tools, hardware, and the model you choose.
 
+You can download the [free guide](https://drive.google.com/file/d/1-V5Stfv7TxQZszUOxqrXh9Z48VUdEejm/view) from here.
+
 ## 13. How Much of the Editing Was Actually Done by AI?
 
 Now comes the question that matters the most.
